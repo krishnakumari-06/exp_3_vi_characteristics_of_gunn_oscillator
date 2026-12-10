@@ -77,11 +77,10 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+ <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/32012794-17db-4635-8cd3-8b01905e3509" />
 
-## Calculation
+ <img width="1208" height="1600" alt="image" src="https://github.com/user-attachments/assets/e6142447-9714-458c-9eac-5287a5422c42" />
 
-*(Include your own calculation relevant to the experiment.)*
 
 ## Precautions
 
@@ -91,4 +90,4 @@ Although a Gunn oscillator can be amplitude-modulated with the bias voltage, a s
 
 ## Conclusion
 
-*(Write your own.)*
+ The experiment confirmed Gunn diode operation through its negative resistance region and showed that proper biasing enables stable microwave frequency and power generation.
